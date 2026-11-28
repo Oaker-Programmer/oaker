@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Travel editorial poster for a rail journey through China">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ebe1cb"/>
+      <stop offset=".48" stop-color="#d8c3a3"/>
+      <stop offset="1" stop-color="#aab2a0"/>
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop offset="0" stop-color="#feefbd"/>
+      <stop offset=".45" stop-color="#f3c078"/>
+      <stop offset="1" stop-color="#f3c078" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mountFar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c917f"/>
+      <stop offset="1" stop-color="#4e6459"/>
+    </linearGradient>
+    <linearGradient id="mountNear" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#324f42"/>
+      <stop offset="1" stop-color="#162b24"/>
+    </linearGradient>
+    <linearGradient id="train" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2ded3"/>
+      <stop offset=".52" stop-color="#c4c1b6"/>
+      <stop offset="1" stop-color="#746f63"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".14"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="soft-light"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="834" cy="384" r="420" fill="url(#sun)" filter="url(#blur)"/>
+  <circle cx="834" cy="384" r="116" fill="#f6cf94" opacity=".68"/>
+  <path d="M0 532 C96 426 163 395 235 429 C296 458 327 390 402 349 C475 309 536 346 589 417 C654 505 706 431 775 408 C859 380 939 440 1011 480 C1072 515 1141 512 1200 497 L1200 760 L0 760Z" fill="url(#mountFar)" opacity=".75"/>
+  <path d="M0 653 C91 589 163 558 237 585 C315 614 363 551 442 534 C529 515 608 557 674 627 C734 690 808 634 891 606 C994 571 1106 638 1200 674 L1200 900 L0 900Z" fill="url(#mountNear)"/>
+  <g fill="none" stroke="#e7e4d8" stroke-width="3" opacity=".2">
+    <path d="M0 722 C149 668 282 697 414 665 C552 632 678 681 810 704 C943 728 1078 694 1200 645"/>
+    <path d="M0 773 C164 715 303 749 439 715 C580 680 709 724 842 748 C976 773 1095 733 1200 702"/>
+  </g>
+  <g stroke="#60645b" stroke-width="3.5" opacity=".6" fill="none">
+    <path d="M0 795 C184 747 350 784 522 760 C691 736 858 761 1200 724"/>
+    <path d="M0 832 C196 784 371 821 544 796 C714 772 895 796 1200 766"/>
+    <path d="M0 867 C216 824 395 855 575 831 C748 807 931 833 1200 799"/>
+    <g stroke-width="2">
+      <path d="M53 789 L33 870"/><path d="M122 775 L102 864"/><path d="M193 771 L174 855"/><path d="M269 769 L252 850"/><path d="M348 768 L332 847"/><path d="M433 764 L418 844"/><path d="M520 760 L507 840"/><path d="M613 762 L603 841"/><path d="M702 766 L695 845"/><path d="M791 771 L785 847"/><path d="M886 771 L883 850"/><path d="M981 770 L979 848"/><path d="M1078 765 L1078 843"/><path d="M1165 753 L1173 832"/>
+    </g>
+  </g>
+  <g transform="translate(170 568)">
+    <path d="M0 118 C0 61 36 17 107 8 L580 8 C663 22 695 65 698 119 L688 170 L14 170 Z" fill="url(#train)"/>
+    <path d="M0 118 C0 61 36 17 107 8 L580 8 C663 22 695 65 698 119 L688 170 L14 170 Z" fill="none" stroke="#5e5d54" stroke-width="2"/>
+    <path d="M22 98 C48 61 72 43 112 36 L205 36 L202 100 Z" fill="#203330"/>
+    <path d="M223 36 H399 V100 H223 Z" fill="#203a36"/>
+    <path d="M417 36 H589 V100 H417 Z" fill="#1e3431"/>
+    <path d="M603 66 C630 77 644 96 649 118 L617 118 L609 93 Z" fill="#263532"/>
+    <path d="M0 123 H698" stroke="#d8d1c3" stroke-width="4"/>
+    <path d="M16 170 H688 L676 205 H28 Z" fill="#272a25"/>
+    <g fill="none" stroke="#decba3" stroke-width="3" opacity=".7">
+      <path d="M252 36 V100"/><path d="M297 36 V100"/><path d="M357 36 V100"/><path d="M449 36 V100"/><path d="M507 36 V100"/><path d="M561 36 V100"/>
+    </g>
+    <g fill="#ece1c8" opacity=".8">
+      <circle cx="75" cy="66" r="5"/><circle cx="133" cy="60" r="4"/><circle cx="172" cy="54" r="3"/>
+    </g>
+    <g stroke="#b5ad9e" stroke-width="4" fill="none">
+      <path d="M205 103 C259 123 305 145 354 170"/><path d="M520 100 C563 126 602 143 646 159"/>
+    </g>
+    <g fill="#5b5b53">
+      <circle cx="155" cy="200" r="32"/><circle cx="246" cy="200" r="32"/><circle cx="494" cy="200" r="32"/><circle cx="584" cy="200" r="32"/>
+      <circle cx="155" cy="200" r="14" fill="#2a2b27"/><circle cx="246" cy="200" r="14" fill="#2a2b27"/><circle cx="494" cy="200" r="14" fill="#2a2b27"/><circle cx="584" cy="200" r="14" fill="#2a2b27"/>
+    </g>
+  </g>
+  <g transform="translate(62 74)">
+    <rect x="0" y="0" width="204" height="34" fill="#1c3129"/>
+    <text x="102" y="23" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="3.5" fill="#e8e2d2">EAST BY RAIL · 2026</text>
+    <text x="0" y="97" font-family="'Noto Serif SC','SimSun',serif" font-size="72" fill="#22352c" letter-spacing="6">向东</text>
+    <text x="4" y="132" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="6" fill="#34473b">A JOURNEY THROUGH LANGUAGE &amp; LANDSCAPE</text>
+  </g>
+  <rect width="1200" height="900" filter="url(#grain)" opacity=".24"/>
+  <rect x="28" y="28" width="1144" height="844" fill="none" stroke="#e6dac2" stroke-opacity=".2"/>
+</svg>

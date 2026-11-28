@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Ink wash mountains beneath a pale moon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#0b1314"/>
+      <stop offset="0.55" stop-color="#142323"/>
+      <stop offset="1" stop-color="#080d0d"/>
+    </linearGradient>
+    <radialGradient id="moonGlow">
+      <stop offset="0" stop-color="#efffc7" stop-opacity=".75"/>
+      <stop offset=".45" stop-color="#d8ff8b" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#d8ff8b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ridge1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#36504a"/>
+      <stop offset="1" stop-color="#13221f"/>
+    </linearGradient>
+    <linearGradient id="ridge2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20332f"/>
+      <stop offset="1" stop-color="#0a1211"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9d9c6" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#dbe8d4" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#c9d9c6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".11"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="soft-light"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <circle cx="656" cy="292" r="270" fill="url(#moonGlow)"/>
+  <circle cx="656" cy="292" r="103" fill="#dff5a7" opacity=".92"/>
+  <circle cx="626" cy="267" r="13" fill="#c1db8d" opacity=".28"/>
+  <circle cx="684" cy="326" r="22" fill="#c1db8d" opacity=".18"/>
+  <circle cx="702" cy="246" r="9" fill="#c1db8d" opacity=".22"/>
+  <g stroke="#cce2b8" stroke-width="2.2" opacity=".6" fill="none" stroke-linecap="round">
+    <path d="M290 248 q12 -9 25 0 q12 9 25 0"/>
+    <path d="M330 220 q7 -6 15 0 q8 6 16 0"/>
+    <path d="M238 296 q5 -4 10 0 q5 4 11 0"/>
+  </g>
+  <path d="M0 585 C94 530 153 556 214 491 C271 431 329 471 385 526 C451 590 495 532 558 566 C655 618 738 570 900 505 L900 900 L0 900 Z" fill="#0e1a18" opacity=".9"/>
+  <path d="M0 680 C114 632 187 686 260 636 C357 570 434 620 500 676 C589 750 698 683 900 634 L900 1000 L0 1000 Z" fill="url(#ridge1)" opacity=".62"/>
+  <rect x="0" y="622" width="900" height="98" fill="url(#mist)" filter="url(#soft)"/>
+  <path d="M0 815 C90 747 160 805 246 742 C300 702 344 716 392 759 C437 799 479 803 530 767 C583 729 616 751 675 782 C745 819 824 804 900 763 L900 1200 L0 1200 Z" fill="url(#ridge2)"/>
+  <path d="M0 970 C133 892 236 932 323 902 C436 863 503 926 592 949 C696 975 803 925 900 891 L900 1200 L0 1200 Z" fill="#07100e"/>
+  <path d="M92 1038 C139 1028 168 1058 214 1051 C268 1042 300 1081 350 1092" stroke="#91a68a" stroke-width="2" opacity=".35" fill="none"/>
+  <path d="M622 1095 C677 1074 701 1102 744 1084 C795 1063 833 1068 900 1047" stroke="#91a68a" stroke-width="2" opacity=".25" fill="none"/>
+  <g fill="#d8ff3e" opacity=".8">
+    <circle cx="157" cy="953" r="2"/><circle cx="185" cy="1008" r="1.5"/><circle cx="228" cy="971" r="1"/>
+  </g>
+  <g fill="#e8e3d4" opacity=".72">
+    <text x="86" y="1052" font-family="'Noto Serif SC','SimSun',serif" font-size="92" letter-spacing="8">山水</text>
+    <text x="88" y="1092" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="7" opacity=".55">MOUNTAIN · WATER</text>
+  </g>
+  <g transform="translate(758 1010)" opacity=".8">
+    <rect x="0" y="0" width="54" height="54" fill="none" stroke="#e96644" stroke-width="2"/>
+    <text x="27" y="36" text-anchor="middle" font-family="'Noto Serif SC','SimSun',serif" font-size="27" fill="#e96644">山</text>
+  </g>
+  <rect width="900" height="1200" filter="url(#grain)" opacity=".24"/>
+  <rect x="28" y="28" width="844" height="1144" fill="none" stroke="#e6eadc" stroke-opacity=".12"/>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="A moon gate and Beijing rooftops">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26363a"/>
+      <stop offset=".5" stop-color="#8e9587"/>
+      <stop offset="1" stop-color="#d8c7a9"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d5c5ab"/>
+      <stop offset=".55" stop-color="#a99880"/>
+      <stop offset="1" stop-color="#6c6152"/>
+    </linearGradient>
+    <radialGradient id="moon" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f4e7ca" stop-opacity=".8"/>
+      <stop offset=".7" stop-color="#d9c9ad" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#d9c9ad" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#262b29"/>
+      <stop offset="1" stop-color="#101412"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".14"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="soft-light"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" fill="url(#sky)"/>
+  <circle cx="703" cy="318" r="245" fill="url(#moon)" filter="url(#blur)"/>
+  <circle cx="703" cy="318" r="85" fill="#e9dbc1" opacity=".64"/>
+  <path d="M0 678 L900 620 L900 1200 L0 1200Z" fill="url(#wall)"/>
+  <g stroke="#726858" fill="none" opacity=".28">
+    <path d="M0 754 H900"/><path d="M0 847 H900"/><path d="M0 942 H900"/><path d="M0 1037 H900"/><path d="M0 1132 H900"/>
+    <path d="M154 675 V1200"/><path d="M340 656 V1200"/><path d="M553 638 V1200"/><path d="M742 624 V1200"/>
+  </g>
+  <g transform="translate(113 718)">
+    <path d="M-38 0 C112 -52 272 -50 390 4 L458 91 L-100 104 Z" fill="#171c1a"/>
+    <path d="M-100 104 C94 137 290 135 458 91 L458 134 L-100 145 Z" fill="url(#roof)"/>
+    <path d="M-100 145 C97 173 291 168 458 134 L458 176 C291 209 89 218 -100 183 Z" fill="#4d493d"/>
+    <path d="M-100 183 C92 222 296 214 458 176 L458 198 L-100 205 Z" fill="#272a25"/>
+    <path d="M-84 150 L-127 118 L-96 199 L-61 178 Z" fill="#333731"/>
+    <path d="M442 138 L489 108 L458 181 L426 169 Z" fill="#333731"/>
+    <g fill="#d9b46c" opacity=".8">
+      <circle cx="29" cy="155" r="4"/><circle cx="107" cy="159" r="4"/><circle cx="184" cy="160" r="4"/><circle cx="261" cy="157" r="4"/><circle cx="338" cy="149" r="4"/><circle cx="408" cy="138" r="4"/>
+    </g>
+  </g>
+  <g transform="translate(176 677)">
+    <path d="M0 147 C15 43 100 -9 180 8 C269 27 323 94 326 177 L287 177 C284 112 239 61 166 48 C94 35 42 83 38 147 Z" fill="#77705f"/>
+    <path d="M24 154 C39 76 107 34 176 48 C246 63 290 115 291 177 L326 177 C323 94 269 27 180 8 C92 -10 12 44 0 147 Z" fill="#a89b85"/>
+    <g stroke="#716758" fill="none" opacity=".6">
+      <path d="M32 178 C38 97 92 54 165 42 C239 55 285 102 291 178"/>
+      <path d="M62 170 C69 108 112 76 166 70 C220 76 258 112 263 170"/>
+    </g>
+    <path d="M0 147 C3 237 74 293 162 292 C257 294 324 234 326 177 Z" fill="#171d1a" opacity=".28"/>
+  </g>
+  <g transform="translate(545 810)">
+    <rect x="0" y="0" width="212" height="257" fill="#8f7e68" opacity=".3"/>
+    <rect x="0" y="0" width="212" height="257" fill="none" stroke="#5b5144" stroke-width="4" opacity=".5"/>
+    <path d="M0 0 L104 55 L212 0 M0 257 L104 177 L212 257" stroke="#625647" stroke-width="2" fill="none" opacity=".5"/>
+    <g stroke="#4f463a" stroke-width="7" opacity=".7">
+      <path d="M27 0 V257 M70 0 V257 M140 0 V257 M185 0 V257"/>
+    </g>
+    <circle cx="160" cy="132" r="7" fill="#d7bd86"/>
+  </g>
+  <g transform="translate(49 563)">
+    <path d="M0 42 C32 35 66 39 94 53" stroke="#312820" stroke-width="3" fill="none"/>
+    <path d="M23 53 C13 96 14 139 26 177 C47 190 68 188 84 176 C91 138 88 94 77 56 Z" fill="#b23c26"/>
+    <path d="M23 53 C13 96 14 139 26 177 C47 190 68 188 84 176 C91 138 88 94 77 56 Z" fill="none" stroke="#e5b460" stroke-width="2" opacity=".5"/>
+    <path d="M45 184 V223 M62 182 V229" stroke="#d8a151" stroke-width="2"/>
+    <circle cx="52" cy="115" r="20" fill="#f7b465" opacity=".15" filter="url(#blur)"/>
+  </g>
+  <path d="M0 1025 C98 986 187 963 302 990 C433 1021 554 964 692 986 C782 999 846 985 900 966 L900 1200 L0 1200Z" fill="#24302b" opacity=".85"/>
+  <g fill="#e7dfce" font-family="'Noto Serif SC','SimSun',serif">
+    <text x="70" y="1075" font-size="88" letter-spacing="10">庭院</text>
+    <text x="75" y="1121" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="7" opacity=".57">COURTYARD · STILLNESS</text>
+  </g>
+  <rect width="900" height="1200" filter="url(#grain)" opacity=".24"/>
+  <rect x="28" y="28" width="844" height="1144" fill="none" stroke="#eee3d0" stroke-opacity=".14"/>
+</svg>

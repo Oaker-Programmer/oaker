@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Editorial identity concept for a Chinese tea brand">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14231d"/>
+      <stop offset=".6" stop-color="#1d3025"/>
+      <stop offset="1" stop-color="#0a1510"/>
+    </linearGradient>
+    <linearGradient id="pack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8dfc9"/>
+      <stop offset=".5" stop-color="#cbbf9f"/>
+      <stop offset="1" stop-color="#8f866d"/>
+    </linearGradient>
+    <linearGradient id="pack2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#314b3a"/>
+      <stop offset="1" stop-color="#16291c"/>
+    </linearGradient>
+    <radialGradient id="lime" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#d8ff3e" stop-opacity=".85"/>
+      <stop offset=".5" stop-color="#a2c62c" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#a2c62c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".13"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="soft-light"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="881" cy="421" r="350" fill="url(#lime)" filter="url(#blur)" opacity=".25"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#d8ff3e">
+    <text x="75" y="92" font-size="13" letter-spacing="7" opacity=".75">IDENTITY CONCEPT / 01</text>
+    <text x="75" y="807" font-size="12" letter-spacing="5" opacity=".45">TEA · WORDS · RITUAL</text>
+  </g>
+  <text x="72" y="190" font-family="'Noto Serif SC','SimSun',serif" font-size="88" fill="#ece5d4" letter-spacing="10">一席茶语</text>
+  <text x="77" y="232" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#aebbaf" letter-spacing="6">A TABLE, A STORY, A BRIDGE</text>
+  <g transform="translate(319 273) rotate(-3)">
+    <path d="M0 52 L301 0 L363 478 L35 528 Z" fill="#0a110d" opacity=".45" transform="translate(24 28)" filter="url(#blur)"/>
+    <path d="M0 52 L301 0 L363 478 L35 528 Z" fill="url(#pack)"/>
+    <path d="M0 52 L56 43 L95 517 L35 528 Z" fill="#b3a788" opacity=".45"/>
+    <path d="M95 20 L260 0" stroke="#373b2d" stroke-width="2" opacity=".3"/>
+    <g transform="translate(160 150) rotate(2)">
+      <circle cx="0" cy="0" r="88" fill="none" stroke="#334438" stroke-width="2" opacity=".55"/>
+      <text x="0" y="29" text-anchor="middle" font-family="'KaiTi','STKaiti','SimSun',serif" font-size="80" fill="#293a2e">茶</text>
+      <text x="0" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" letter-spacing="4" fill="#3c4a3e">TEA &amp; CONVERSATION</text>
+    </g>
+    <text x="65" y="361" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="3.5" fill="#3f4739" transform="rotate(-2 65 361)">OAKAR LANGUAGE STUDIO · EDITION 01</text>
+    <rect x="292" y="370" width="38" height="38" fill="#a53d2a" transform="translate(0 14)"/>
+    <text x="311" y="402" text-anchor="middle" font-family="'Noto Serif SC','SimSun',serif" font-size="20" fill="#ecdfc9">译</text>
+  </g>
+  <g transform="translate(742 260) rotate(7)">
+    <path d="M0 50 L246 0 L300 406 L28 454 Z" fill="#0a110d" opacity=".45" transform="translate(20 26)" filter="url(#blur)"/>
+    <path d="M0 50 L246 0 L300 406 L28 454 Z" fill="url(#pack2)"/>
+    <path d="M0 50 L42 42 L70 446 L28 454 Z" fill="#0d1911" opacity=".5"/>
+    <circle cx="155" cy="188" r="72" fill="none" stroke="#cbd8b3" stroke-width="1.5" opacity=".5"/>
+    <text x="155" y="218" text-anchor="middle" font-family="'KaiTi','STKaiti','SimSun',serif" font-size="72" fill="#e7e3d1">语</text>
+    <text x="155" y="343" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" letter-spacing="4" fill="#b9c7b0">BETWEEN TWO WORLDS</text>
+    <path d="M82 68 H231" stroke="#d8ff3e" stroke-width="1" opacity=".4"/>
+  </g>
+  <g transform="translate(842 649)">
+    <ellipse cx="64" cy="146" rx="120" ry="27" fill="#000" opacity=".35" filter="url(#blur)"/>
+    <path d="M-20 44 C-17 105 134 119 168 43 L154 12 C92 33 44 32 0 14 Z" fill="#cbd2bd"/>
+    <ellipse cx="74" cy="15" rx="74" ry="22" fill="#e5e7d5"/>
+    <ellipse cx="74" cy="17" rx="57" ry="15" fill="#69805e"/>
+    <path d="M164 33 C200 38 204 89 163 99" stroke="#aab6a1" stroke-width="12" fill="none"/>
+  </g>
+  <path d="M747 617 C729 566 768 528 756 482 C748 450 767 433 785 417" stroke="#c8d4b6" stroke-width="3" opacity=".23" fill="none" filter="url(#blur)"/>
+  <rect width="1200" height="900" filter="url(#grain)" opacity=".24"/>
+  <rect x="36" y="36" width="1128" height="828" fill="none" stroke="#d9e7bd" stroke-opacity=".13"/>
+</svg>
