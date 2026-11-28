@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Cinematic subtitle translation study in teal">
+  <defs>
+    <linearGradient id="scene" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1c21"/>
+      <stop offset=".45" stop-color="#164248"/>
+      <stop offset=".72" stop-color="#54756d"/>
+      <stop offset="1" stop-color="#c5a47f"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop offset="0" stop-color="#f4d9aa" stop-opacity=".9"/>
+      <stop offset=".55" stop-color="#e3ad78" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#e3ad78" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b9cfbf" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#b9cfbf" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#b9cfbf" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".14"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="screen"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#scene)"/>
+  <circle cx="951" cy="592" r="370" fill="url(#light)" filter="url(#blur)"/>
+  <circle cx="951" cy="592" r="76" fill="#f8dfb1" opacity=".7"/>
+  <path d="M0 608 C139 550 242 579 337 530 C437 479 530 512 630 560 C737 611 838 590 954 537 C1038 498 1123 504 1200 523 L1200 710 L0 710Z" fill="#1e3b36" opacity=".68"/>
+  <rect x="0" y="606" width="1200" height="130" fill="url(#mist)" filter="url(#soft)"/>
+  <path d="M0 735 C170 664 289 711 418 681 C545 652 635 698 735 731 C848 768 963 719 1200 659 L1200 900 L0 900Z" fill="#102c2b"/>
+  <path d="M0 829 C168 769 293 824 437 781 C582 737 686 774 824 809 C991 851 1073 803 1200 774 L1200 900 L0 900Z" fill="#081716"/>
+  <g stroke="#c7dac9" stroke-width="2" fill="none" opacity=".38">
+    <path d="M535 180 q17 -12 34 0 q17 12 35 0"/><path d="M627 151 q10 -7 20 0 q10 7 21 0"/>
+    <path d="M705 208 q7 -5 14 0 q7 5 15 0"/>
+  </g>
+  <g fill="#dce9d2" font-family="'Noto Serif SC','SimSun',serif" opacity=".82">
+    <text x="106" y="707" font-size="24" letter-spacing="9">字幕是有温度的第二次写作</text>
+    <text x="107" y="739" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="5" opacity=".7">SUBTITLES · A SECOND WRITING</text>
+  </g>
+  <g transform="translate(0 804)">
+    <text x="600" y="0" text-anchor="middle" font-family="'Noto Serif SC','SimSun',sans-serif" font-size="34" fill="#f0eadb" letter-spacing="3">有些话，只有走进另一种语言，才被真正听见。</text>
+    <text x="600" y="39" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#e8e2d3" opacity=".64" letter-spacing="2.5">SOME WORDS ARE ONLY HEARD WHEN THEY FIND ANOTHER LANGUAGE.</text>
+  </g>
+  <g fill="none" stroke="#d9e1cf" opacity=".35">
+    <path d="M54 54 H144 M54 54 V144" stroke-width="1.5"/>
+    <path d="M1146 54 H1056 M1146 54 V144" stroke-width="1.5"/>
+    <path d="M54 846 H144 M54 846 V756" stroke-width="1.5"/>
+    <path d="M1146 846 H1056 M1146 846 V756" stroke-width="1.5"/>
+  </g>
+  <rect width="1200" height="900" filter="url(#grain)" opacity=".24"/>
+</svg>

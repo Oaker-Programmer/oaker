@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="An origami crane on cinnabar red">
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c53e28"/>
+      <stop offset=".55" stop-color="#a82c1d"/>
+      <stop offset="1" stop-color="#65170f"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8eed8"/>
+      <stop offset=".48" stop-color="#e7d5b7"/>
+      <stop offset="1" stop-color="#bfa585"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9c3a3"/>
+      <stop offset="1" stop-color="#8e7359"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".55" cy=".42" r=".56">
+      <stop offset="0" stop-color="#ffd7a1" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ffd7a1" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".15"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="soft-light"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" fill="url(#red)"/>
+  <rect width="900" height="1200" fill="url(#light)"/>
+  <circle cx="648" cy="332" r="142" fill="none" stroke="#f0d7b2" stroke-width="1.5" opacity=".28"/>
+  <circle cx="648" cy="332" r="118" fill="#ecd9ba" opacity=".07"/>
+  <ellipse cx="446" cy="930" rx="328" ry="62" fill="#3d0c08" opacity=".58" filter="url(#shadow)"/>
+  <g transform="translate(156 361)">
+    <path d="M300 198 L512 90 L431 330 L336 309 Z" fill="url(#shade)" opacity=".75"/>
+    <path d="M300 198 L17 312 L136 102 L242 136 Z" fill="#f2e6d1"/>
+    <path d="M136 102 L300 198 L242 136 Z" fill="#cdb79a" opacity=".9"/>
+    <path d="M300 198 L431 330 L443 601 L336 309 Z" fill="url(#paper)"/>
+    <path d="M300 198 L336 309 L159 559 L186 490 Z" fill="url(#shade)" opacity=".55"/>
+    <path d="M336 309 L443 601 L268 680 L159 559 Z" fill="url(#paper)"/>
+    <path d="M159 559 L268 680 L105 719 L82 685 Z" fill="#d6c2a5"/>
+    <path d="M443 601 L520 698 L416 751 L268 680 Z" fill="#bc9e7d"/>
+    <path d="M512 90 L431 330 L443 601 L524 688 L578 644 L490 324 Z" fill="#d6c1a2" opacity=".72"/>
+    <path d="M431 330 L512 90 L548 84 L501 285 Z" fill="#f6e9d2"/>
+    <path d="M600 675 C682 661 709 711 695 765 C681 821 611 817 590 775 C573 741 584 709 614 701" fill="none" stroke="#ead8bb" stroke-width="13" stroke-linecap="round"/>
+    <path d="M17 312 L58 265 L137 292 L136 102 Z" fill="url(#paper)"/>
+    <path d="M17 312 L58 265 L142 210 L136 102 Z" fill="#decdb4"/>
+    <path d="M0 0 L512 90 L300 198 Z" fill="#f7ecd9" opacity=".25"/>
+    <path d="M443 601 L524 688 L578 644 L508 595 Z" fill="#b79777"/>
+    <g stroke="#8f7156" stroke-width="1.3" opacity=".5" fill="none">
+      <path d="M300 198 L336 309 L443 601 M336 309 L159 559 M336 309 L268 680 M139 103 L300 198 L431 330 M431 330 L512 90"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#f3dfc3" opacity=".38" stroke-width="1.2">
+    <path d="M0 145 C188 118 398 144 900 79"/>
+    <path d="M0 1080 C270 1043 589 1092 900 1049"/>
+    <path d="M0 1116 C276 1075 586 1126 900 1087" opacity=".5"/>
+  </g>
+  <g fill="#f0eadc" font-family="'Noto Serif SC','SimSun',serif">
+    <text x="70" y="188" font-size="40" letter-spacing="14" opacity=".9">千纸鹤</text>
+    <text x="73" y="228" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="7" opacity=".6">A THOUSAND WISHES</text>
+    <text x="70" y="1078" font-size="88" letter-spacing="8">纸鹤</text>
+    <text x="75" y="1122" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="7" opacity=".58">ORIGAMI · HOPE</text>
+  </g>
+  <g transform="translate(760 1010) rotate(8)">
+    <rect width="58" height="58" fill="none" stroke="#eedcc0" stroke-width="1.5" opacity=".7"/>
+    <text x="29" y="38" text-anchor="middle" font-family="'Noto Serif SC','SimSun',serif" font-size="25" fill="#eedcc0" opacity=".85">鹤</text>
+  </g>
+  <rect width="900" height="1200" filter="url(#grain)" opacity=".24"/>
+  <rect x="28" y="28" width="844" height="1144" fill="none" stroke="#f5e3c9" stroke-opacity=".16"/>
+</svg>

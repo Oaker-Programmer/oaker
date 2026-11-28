@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Shanghai skyline at dusk">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17152e"/>
+      <stop offset=".36" stop-color="#493757"/>
+      <stop offset=".65" stop-color="#c36861"/>
+      <stop offset=".82" stop-color="#f2a56a"/>
+      <stop offset="1" stop-color="#f8d39a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff3c1" stop-opacity=".95"/>
+      <stop offset=".23" stop-color="#ffc174" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#ff9c58" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b67b70"/>
+      <stop offset=".3" stop-color="#4c4051"/>
+      <stop offset="1" stop-color="#11131e"/>
+    </linearGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#10101d"/>
+      <stop offset=".55" stop-color="#202033"/>
+      <stop offset="1" stop-color="#0a0b14"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".11"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="soft-light"/>
+    </filter>
+    <pattern id="windows" width="18" height="26" patternUnits="userSpaceOnUse">
+      <rect width="18" height="26" fill="none"/>
+      <rect x="3" y="7" width="3" height="4" fill="#ffd88f" opacity=".54"/>
+      <rect x="11" y="16" width="3" height="4" fill="#ffd88f" opacity=".25"/>
+    </pattern>
+    <pattern id="windows2" width="25" height="20" patternUnits="userSpaceOnUse">
+      <rect x="4" y="5" width="8" height="3" fill="#b7d7ff" opacity=".4"/>
+      <rect x="4" y="13" width="8" height="2" fill="#f5c67e" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1200" fill="url(#sky)"/>
+  <circle cx="655" cy="726" r="310" fill="url(#sun)" filter="url(#blur)"/>
+  <circle cx="655" cy="728" r="81" fill="#ffe4a8" opacity=".78"/>
+  <g fill="#bfa3a7" opacity=".18">
+    <path d="M0 638 C154 604 265 635 387 614 C546 586 712 600 900 644 L900 700 L0 700Z"/>
+    <path d="M0 682 C177 660 307 688 478 663 C636 640 755 668 900 682 L900 720 L0 720Z"/>
+  </g>
+  <g opacity=".85">
+    <path d="M0 926 L52 926 L52 747 L92 747 L92 926 L147 926 L147 701 L197 701 L197 926 L238 926 L238 779 L282 779 L282 926 L323 926 L323 625 L368 625 L368 926 L437 926 L437 839 L474 839 L474 926 L900 926 L900 1200 L0 1200Z" fill="#131220"/>
+    <path d="M78 790 H116 V926 H78Z M174 738 H212 V926 H174Z M447 865 H468 V926 H447Z" fill="url(#windows)" opacity=".9"/>
+    <g transform="translate(551 408)">
+      <path d="M0 520 L43 520 L55 180 L82 180 L91 520 L130 520 L142 355 L170 355 L178 520 L238 520 L238 620 L0 620Z" fill="url(#tower)"/>
+      <path d="M66 180 L58 0 L78 0 L82 180Z" fill="#1b1a2b"/>
+      <ellipse cx="71" cy="228" rx="32" ry="27" fill="#f6bd74" opacity=".35"/>
+      <path d="M0 520 L43 520 L55 180 L82 180 L91 520 L130 520 L142 355 L170 355 L178 520 L238 520 L238 620 L0 620Z" fill="url(#windows2)" opacity=".9"/>
+      <path d="M58 0 V162 M82 0 V162" stroke="#e08572" stroke-width="2" opacity=".5"/>
+    </g>
+    <g transform="translate(352 426)">
+      <path d="M0 500 L42 500 L52 227 L86 95 L120 227 L130 500 L176 500 L176 590 L0 590Z" fill="#181728"/>
+      <path d="M86 95 L74 -10 L98 -10 L100 90Z" fill="#28233a"/>
+      <path d="M52 227 L86 95 L120 227 L102 227 L86 144 L69 227Z" fill="#242137"/>
+      <path d="M0 500 L42 500 L52 227 L86 95 L120 227 L130 500 L176 500 L176 590 L0 590Z" fill="url(#windows)" opacity=".6"/>
+    </g>
+    <g transform="translate(734 495)">
+      <path d="M0 452 L76 452 L87 412 L147 389 L157 452 L215 452 L215 540 L0 540Z" fill="#1b1928"/>
+      <path d="M77 412 L88 75 L143 62 L150 389 Z" fill="#232034"/>
+      <path d="M104 75 L111 12 L132 12 L139 70 Z" fill="#3e3047"/>
+      <path d="M77 412 L88 75 L143 62 L150 389 Z" fill="url(#windows2)" opacity=".5"/>
+    </g>
+  </g>
+  <rect x="0" y="916" width="900" height="284" fill="url(#river)"/>
+  <g opacity=".52">
+    <path d="M0 950 C142 960 265 943 439 958 C601 972 747 956 900 946" stroke="#f6bf86" stroke-width="3" fill="none"/>
+    <path d="M41 1004 C215 1018 345 998 487 1016 C623 1033 767 1015 876 1003" stroke="#e69e79" stroke-width="1.5" fill="none" opacity=".65"/>
+    <path d="M623 935 V1015 M648 935 V1040 M673 935 V995 M707 935 V1064" stroke="#ffd58e" stroke-width="5" opacity=".18"/>
+  </g>
+  <g fill="#e9d9c5" font-family="'Noto Serif SC','SimSun',serif">
+    <text x="67" y="1080" font-size="92" letter-spacing="10">上海</text>
+    <text x="72" y="1126" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="7" opacity=".6">CITY OF LIGHT · DUSK</text>
+  </g>
+  <rect width="900" height="1200" filter="url(#grain)" opacity=".24"/>
+  <rect x="28" y="28" width="844" height="1144" fill="none" stroke="#f7d6b0" stroke-opacity=".14"/>
+</svg>

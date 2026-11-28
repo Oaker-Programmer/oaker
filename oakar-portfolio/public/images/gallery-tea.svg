@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="A quiet Chinese tea ceremony">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c9b896"/>
+      <stop offset=".46" stop-color="#8f826b"/>
+      <stop offset="1" stop-color="#3e3c34"/>
+    </linearGradient>
+    <radialGradient id="window" cx=".5" cy=".4" r=".55">
+      <stop offset="0" stop-color="#fff6d6" stop-opacity=".95"/>
+      <stop offset=".55" stop-color="#d7c69f" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#7d725f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#51483a"/>
+      <stop offset="1" stop-color="#1e1d19"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d6e3d0"/>
+      <stop offset=".5" stop-color="#9caf9c"/>
+      <stop offset="1" stop-color="#5d7064"/>
+    </linearGradient>
+    <radialGradient id="pool">
+      <stop offset="0" stop-color="#7d532e" stop-opacity=".9"/>
+      <stop offset=".7" stop-color="#4d321d" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#2d2117" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="steam"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".16"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="soft-light"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" fill="url(#room)"/>
+  <rect x="0" y="0" width="900" height="660" fill="url(#window)"/>
+  <g opacity=".19" stroke="#3c362b" stroke-width="15" fill="none">
+    <rect x="170" y="82" width="560" height="520"/>
+    <path d="M450 82 V602 M170 342 H730"/>
+    <path d="M210 118 H430 M470 118 H690 M210 386 H430 M470 386 H690"/>
+  </g>
+  <path d="M0 705 C217 663 483 673 900 724 L900 1200 L0 1200 Z" fill="url(#table)"/>
+  <path d="M0 760 C275 717 602 722 900 776" stroke="#a18b69" stroke-width="2" opacity=".3" fill="none"/>
+  <g transform="translate(108 260) rotate(-2)" opacity=".78">
+    <rect x="0" y="0" width="148" height="420" fill="#ebe4d3"/>
+    <rect x="0" y="0" width="148" height="420" fill="none" stroke="#443c30" stroke-width="1"/>
+    <g font-family="'KaiTi','STKaiti','SimSun',serif" fill="#3b362d" font-size="31" writing-mode="vertical-rl" letter-spacing="10">
+      <text x="116" y="42">茶烟轻扬</text>
+      <text x="70" y="88" font-size="21" opacity=".7">一盏清欢</text>
+    </g>
+    <rect x="117" y="325" width="24" height="24" fill="#b5412d" opacity=".8"/>
+  </g>
+  <ellipse cx="466" cy="875" rx="316" ry="95" fill="#000" opacity=".22" filter="url(#soft)"/>
+  <ellipse cx="456" cy="845" rx="180" ry="55" fill="url(#pool)"/>
+  <g transform="translate(292 663)">
+    <path d="M30 194 C43 310 226 324 278 209 L257 132 C176 166 110 164 49 132 Z" fill="url(#cup)"/>
+    <ellipse cx="154" cy="133" rx="106" ry="43" fill="#c9d6c5"/>
+    <ellipse cx="154" cy="136" rx="83" ry="30" fill="#6a4f2d"/>
+    <ellipse cx="146" cy="130" rx="70" ry="22" fill="#8b673b" opacity=".8"/>
+    <ellipse cx="128" cy="124" rx="31" ry="9" fill="#b68b57" opacity=".24"/>
+    <path d="M282 160 C337 171 338 253 277 271" stroke="#879987" fill="none" stroke-width="20"/>
+    <path d="M282 160 C327 171 327 253 280 266" stroke="#8a9e8d" fill="none" stroke-width="14" opacity=".8"/>
+    <ellipse cx="160" cy="303" rx="98" ry="17" fill="#403125" opacity=".4"/>
+  </g>
+  <g stroke="#e8dfc6" fill="none" opacity=".35" filter="url(#steam)" stroke-linecap="round">
+    <path d="M407 662 C371 596 445 553 414 481 C391 429 435 394 430 353" stroke-width="9"/>
+    <path d="M470 676 C509 613 447 559 490 503 C522 461 491 415 507 373" stroke-width="7"/>
+    <path d="M520 683 C541 635 507 603 536 563" stroke-width="4"/>
+  </g>
+  <g transform="translate(680 910) rotate(17)">
+    <rect x="0" y="0" width="40" height="213" rx="18" fill="#42463a"/>
+    <rect x="-13" y="194" width="66" height="22" rx="11" fill="#35392f"/>
+    <path d="M8 24 C48 68 15 107 35 158" stroke="#7a7b65" stroke-width="2" opacity=".5" fill="none"/>
+  </g>
+  <g transform="translate(645 860)">
+    <ellipse cx="0" cy="0" rx="53" ry="17" fill="#c4b18c" opacity=".35"/>
+    <path d="M-39 -4 C-24 34 26 34 41 -5 Z" fill="#d8d0bc"/>
+    <ellipse cx="1" cy="-5" rx="41" ry="10" fill="#a5c092" opacity=".55"/>
+  </g>
+  <g fill="#e8e2d3" opacity=".7" font-family="'Noto Serif SC','SimSun',serif">
+    <text x="74" y="1088" font-size="86" letter-spacing="10">一盏茶</text>
+    <text x="78" y="1128" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="7" opacity=".6">A QUIET RITUAL</text>
+  </g>
+  <rect width="900" height="1200" filter="url(#grain)" opacity=".24"/>
+  <rect x="28" y="28" width="844" height="1144" fill="none" stroke="#efe7d2" stroke-opacity=".14"/>
+</svg>
