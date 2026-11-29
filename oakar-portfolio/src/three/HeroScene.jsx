@@ -364,7 +364,7 @@ export function HeroScene({
   // renderer (including an expensive setSize) whenever a Canvas prop changes
   // identity. Inline objects would re-run that on every hero re-render.
   const dprConfig = useMemo(
-    () => [1, lowPower ? 1 : mobile ? 1 : portrait ? 1.25 : 1.7],
+    () => [1, lowPower ? 1.5 : mobile ? 2 : portrait ? 1.75 : 2],
     [lowPower, mobile, portrait],
   )
   const cameraConfig = useMemo(
