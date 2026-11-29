@@ -47,7 +47,7 @@ export const site = {
         name: 'Chinese',
         native: '中文',
         // EDIT ME: add your real level (e.g. "Conversational", "Advanced", "HSK 5").
-        level: 'Add your level',
+        level: 'Advanced',
         editable: true,
       },
       {
@@ -55,7 +55,7 @@ export const site = {
         name: 'English',
         native: 'English',
         // EDIT ME: add your real level.
-        level: 'Add your level',
+        level: 'N/A',
         editable: true,
       },
     ],
@@ -74,14 +74,14 @@ export const site = {
       caption: 'Facebook · Oakar Moe Myint',
     },
   },
-  email: 'oakermoemyint@gmail.com',
+  email: 'oakermoemyint8@gmail.com',
   phone: '09 951 900 646',
   phoneHref: 'tel:+959951900646',
   whatsapp: 'https://wa.me/959951900646',
   socials: {
     facebook: 'https://www.facebook.com/share/1E2uwtoxn3/',
     // EDIT ME: replace with your Telegram link when you have one.
-    telegram: 'https://t.me/your_telegram_username',
+    telegram: 'https://t.me/godmoji5678',
     tiktok: 'https://www.tiktok.com/@oaker65?_r=1&_t=ZS-9BPwIfoeRDq',
   },
   nav: [
